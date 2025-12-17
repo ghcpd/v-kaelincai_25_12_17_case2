@@ -1,0 +1,2 @@
+# No special dependencies required beyond pytest for testing
+pytest>=6.0
