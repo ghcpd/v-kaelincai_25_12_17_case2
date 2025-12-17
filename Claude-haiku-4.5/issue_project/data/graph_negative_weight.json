@@ -1,0 +1,47 @@
+{
+  "nodes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "edges": [
+    {
+      "from": "A",
+      "to": "B",
+      "weight": 5
+    },
+    {
+      "from": "A",
+      "to": "C",
+      "weight": 2
+    },
+    {
+      "from": "C",
+      "to": "D",
+      "weight": 1
+    },
+    {
+      "from": "D",
+      "to": "F",
+      "weight": -3
+    },
+    {
+      "from": "F",
+      "to": "B",
+      "weight": 1
+    },
+    {
+      "from": "A",
+      "to": "E",
+      "weight": 1
+    },
+    {
+      "from": "E",
+      "to": "B",
+      "weight": 6
+    }
+  ]
+}
